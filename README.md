@@ -16,3 +16,19 @@ Salida de Python
 
 Salida de Java
 ![alt text](assets/sortSelectionJava.png)
+
+### Practica 3 - 23/OCT
+Metodo Sort Insertion
+
+#### 1. Arreglo de numeros enteros
+![alt text](<assets/sortInsertion numeros.png>)
+
+#### 2. Arreglo de cadenas (nombres)
+![alt text](<assets/sortInsertion nombres.png>)
+
+#### 3. Arreglo de personas ordenado por nombre
+![alt text](<assets/sortInsertion personasNombres.png>)
+
+#### 4. Arreglo de personas ordenado por edad
+![alt text](<assets/sortInsertion personasEdad.png>)
+
