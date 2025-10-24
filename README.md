@@ -21,14 +21,14 @@ Salida de Java
 Metodo Sort Insertion
 
 #### 1. Arreglo de numeros enteros
-![alt text](<assets/sortInsertion numeros.png>)
+![alt text](assets/int.png)
 
 #### 2. Arreglo de cadenas (nombres)
-![alt text](<assets/sortInsertion nombres.png>)
+![alt text](assets/cad.png)
 
 #### 3. Arreglo de personas ordenado por nombre
-![alt text](<assets/sortInsertion personasNombres.png>)
+![alt text](assets/pN.png)
 
 #### 4. Arreglo de personas ordenado por edad
-![alt text](<assets/sortInsertion personasEdad.png>)
+![alt text](assets/pE.png)
 
